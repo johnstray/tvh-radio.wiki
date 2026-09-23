@@ -1,5 +1,3 @@
-# Installation
-
 `tvh-radio` is intended for Linux systems and requires Python 3, GStreamer 1.x, the GStreamer plugins used by the configured pipeline, and the Python GStreamer/PyGObject bindings.
 
 ## Clone the repository
