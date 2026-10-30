@@ -1,7 +1,7 @@
 <a id="readme-top"></a>
 <div align="center">
 
-<img src="images/logo-full.png" alt="tvh-radio Logo" height="300" />
+<img src="https://github.com/johnstray/tvh-radio/raw/main/images/logo-full.png" alt="tvh-radio Logo" height="300" />
 
 Turn almost any iHeartRadio internet radio stream into TVHeadend-compatible live channels.
 
