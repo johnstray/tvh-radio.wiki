@@ -1,7 +1,7 @@
 <a id="readme-top"></a>
 <div align="center">
 
-<img src="https://github.com/johnstray/tvh-radio/raw/main/images/logo-full.png" alt="tvh-radio Logo" height="300" />
+<img src="images/logo-full.png" alt="tvh-radio Logo" height="300" />
 
 Turn almost any iHeartRadio internet radio stream into TVHeadend-compatible live channels.
 
@@ -9,9 +9,9 @@ Turn almost any iHeartRadio internet radio stream into TVHeadend-compatible live
 
 [![contributors][badge-contributors]][contributors]
 [![last update][badge-last-commit]][last-commit]
+[![open issues][badge-issues]][issues]
 [![forks][badge-forks]][forks]
 [![stars][badge-stars]][stars]
-[![open issues][badge-issues]][issues]
 
 #### [Documentation][documentation] · [Report Bug][report-bug] · [Request Feature][request-feature]
 
@@ -40,6 +40,7 @@ Turn almost any iHeartRadio internet radio stream into TVHeadend-compatible live
   - [Display and presentation](#display-and-presentation)
   - [Code quality and maintainability](#code-quality-and-maintainability)
 - [Contributing](#contributing)
+  - [Testing](#testing)
   - [Top contributors:](#top-contributors)
   - [Code of Conduct](#code-of-conduct)
 - [FAQ](#faq)
@@ -70,7 +71,15 @@ A master process manages the individual streamers, monitors their health and aut
 
 The project is designed for people who want to make internet radio stations available through a TVHeadend installation, including setups where those channels are then consumed by DVR or media-centre software.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<br />
+
+<div align="center">
+    <img src="docs/screenshot_1.png" alt="Screenshot 1" width="30%">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="docs/screenshot_2.png" alt="Screenshot 2" width="30%">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="docs/screenshot_3.png" alt="Screenshot 3" width="30%">
+</div>
+
+<br />
 
 <!-- Features -->
 ### Features
@@ -309,6 +318,21 @@ Contributions are welcome.
 Before making a significant change, check the existing issues and documentation to see whether the work is already planned.
 
 Please keep the separation between `master.py` and `streamer.py` in mind: the master is responsible for orchestration and process management, while channel-specific streaming functionality belongs in the streamer.
+
+### Testing
+
+`tvh-radio` includes automated tests using pytest.
+
+Install the development dependencies and run the test suite from the repository root:
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+```
+
+The tests cover configuration validation, UDP allocation, playlist generation, metadata handling and master process management.
+
+See the [Development Guide](docs/development.md#automated-testing) for test organisation, running individual tests and manual integration testing.
 
 See [Development][development] for the development workflow and testing guidance.
 
